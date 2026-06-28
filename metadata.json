@@ -1,0 +1,6 @@
+{
+  "name": "Zero Chaos",
+  "description": "An AI decision-making companion that helps you stop overthinking and start doing by reducing decision fatigue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
