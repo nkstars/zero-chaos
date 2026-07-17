@@ -1,4 +1,4 @@
-# Zero Chaos 💜
+# Zero Chaos 
 
 An AI-powered productivity assistant that transforms chaotic thoughts into one clear next action using Google's Gemini API.
 
