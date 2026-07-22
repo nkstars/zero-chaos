@@ -1,6 +1,6 @@
 # Zero Chaos 
 
-An AI-powered productivity assistant that transforms chaotic thoughts into one clear next action using Google's Gemini API.
+An AI productivity coach that transforms chaotic thoughts into realistic daily action plans using Google's Gemini API.
 
 Zero Chaos helps people overcome decision fatigue by turning an unstructured brain dump into a focused, actionable plan. Instead of asking users to manually organize long to-do lists, the application intelligently extracts tasks, prioritizes them, estimates durations, and guides users through one task at a time using Google's Gemini API.
 ---
@@ -16,11 +16,9 @@ https://zero-chaos-399150986988.asia-southeast1.run.app
 
 People often feel overwhelmed by multiple assignments, deadlines, errands, meetings, and personal commitments.
 
-Most productivity apps still expect users to decide:
+Most productivity apps still expect users to decide what to do first, estimate task durations, and constantly reorganize their schedules when plans change.
 
-* what to do first,
-* how long tasks will take,
-* and how to organize everything.
+Zero Chaos removes this cognitive load by acting as an AI productivity coach. It understands workload, available time, deadlines, recurring habits, and changing circumstances to build realistic daily plans.
 
 Zero Chaos removes those decisions entirely.
 
@@ -28,16 +26,20 @@ Zero Chaos removes those decisions entirely.
 
 ## ✨ Features
 
-* Brain Dump interface
-* Gemini-powered task extraction
-* Intelligent task prioritization
-* AI-generated duration estimates
-* "Why this first?" explanations
-* Personalized encouragement
-* "My Day Changed" dynamic replanning
-* One-task-at-a-time focus mode
-* Session-based history
-* Responsive dark/light interface
+- Brain Dump interface
+- Gemini-powered task extraction
+- Intelligent task prioritization
+- AI-assisted duration estimation
+- AI-generated daily planning
+- "Why this first?" explanations
+- Personalized encouragement
+- "My Day Changed" adaptive replanning
+- Daily Habit Tracker
+- Task Tracker
+- Quiet Cauldron focus sessions with custom timers
+- Night Reflection
+- Session history
+- Responsive dark/light interface
 
 ---
 
@@ -79,14 +81,17 @@ npm run dev
 
 ---
 
-## ☁ Google Technologies Used
 
-* Google AI Studio
-* Gemini 2.5 Flash
-* Google Cloud Run
+## OpenAI Build Week
+
+Zero Chaos was submitted as part of OpenAI Build Week 2026.
+
+During the event, I explored OpenAI Codex as part of the hackathon workflow. However, due to limited Codex usage availability, the majority of the project was designed and implemented using Google AI Studio with the Gemini API, along with manual development.
+
+The experience of participating in Build Week helped shape the project's direction and encouraged iterative improvements to the product and user experience.
 
 ---
 
 ## 📌 Built for
 
-Vibe2Ship Hackathon
+OpenAI Build Week 2026
